@@ -1,0 +1,1 @@
+print(df[["Close", "SMA_20", "Mean_Reversion"]].tail())
